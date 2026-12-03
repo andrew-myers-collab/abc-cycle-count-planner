@@ -1,0 +1,70 @@
+{
+  "duplicate_key_file": "items_bad.csv",
+  "expected": {
+    "DEMO-1005/W1": {
+      "class": "B",
+      "freq": 8,
+      "score": 3
+    },
+    "DEMO-1011/W1": {
+      "class": "B",
+      "freq": 16,
+      "score": 4
+    },
+    "DEMO-1017/W1": {
+      "class": "A",
+      "freq": 48,
+      "score": 4
+    },
+    "DEMO-1024/W1": {
+      "class": "A",
+      "freq": 12,
+      "score": 0
+    },
+    "DEMO-1028/W2": {
+      "class": "C",
+      "freq": 2,
+      "score": 2
+    },
+    "DEMO-1031/W2": {
+      "class": "B",
+      "freq": 16,
+      "score": 4
+    },
+    "DEMO-1037/W2": {
+      "class": "B",
+      "freq": 8,
+      "score": 2
+    },
+    "DEMO-1042/W2": {
+      "class": "C",
+      "freq": 4,
+      "score": 5
+    },
+    "DEMO-1053/W1": {
+      "class": "C",
+      "freq": 2,
+      "score": 2
+    },
+    "DEMO-1055/W1": {
+      "class": "A",
+      "freq": 24,
+      "score": 1
+    },
+    "DEMO-1059/W1": {
+      "class": "A",
+      "freq": 24,
+      "score": 3
+    }
+  },
+  "never_counted": [
+    "DEMO-1022/W2",
+    "DEMO-1049/W1"
+  ],
+  "overdue_at_start": [
+    "DEMO-1021/W2",
+    "DEMO-1046/W1",
+    "DEMO-1045/W1"
+  ],
+  "zero_value": "DEMO-1041/W2"
+}

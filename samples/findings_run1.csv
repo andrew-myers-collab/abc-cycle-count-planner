@@ -1,0 +1,13 @@
+rule,name,severity,item,warehouse,lot,status,wms_qty,erp_qty,drift,explained,residual,message
+REC001,Demo rule 001,high,DEMO-1042,W2,,UNEXPLAINED,97,100,-3,0,-1,Synthetic finding
+REC002,Demo rule 002,medium,DEMO-1017,W1,,UNEXPLAINED,97,100,-3,0,-1,Synthetic finding
+REC004,Demo rule 004,low,DEMO-1017,W1,,EXPLAINED,97,100,-1,-2,0,Synthetic finding
+REC001,Demo rule 001,low,DEMO-1037,W2,,EXPLAINED,97,100,-1,-2,0,Synthetic finding
+REC003,Demo rule 003,medium,DEMO-1031,W2,,EXPLAINED_PENDING,97,100,-1,-2,0,Synthetic finding
+REC003,Demo rule 003,low,DEMO-1031,W2,,UNEXPLAINED,97,100,-3,0,-1,Synthetic finding
+REC002,Demo rule 002,low,DEMO-1053,W1,,UNEXPLAINED,97,100,-3,0,-1,Synthetic finding
+REC001,Demo rule 001,medium,DEMO-1059,W1,,EXPLAINED,97,100,-1,-2,0,Synthetic finding
+REC005,Demo rule 005,critical,DEMO-1059,W1,,EXPLAINED,97,100,-1,-2,0,Synthetic finding
+REC001,Demo rule 001,low,DEMO-1005,W1,,EXPLAINED,97,100,-1,-2,0,Synthetic finding
+REC004,Demo rule 004,low,DEMO-1005,W1,,EXPLAINED,97,100,-1,-2,0,Synthetic finding
+REC001,Demo rule 001,high,DEMO-9999,W1,,UNEXPLAINED,97,100,-3,0,-1,Synthetic finding
