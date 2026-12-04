@@ -123,3 +123,7 @@ The `inventory-reconciler` project compares warehouse and ERP quantities and wri
 - ABC (Pareto) classification and cycle counting are general inventory practice. No standard edition applies, so none is cited.
 
 All data in this repository is synthetic.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
